@@ -1,0 +1,21 @@
+{
+  "name": "rayeva-backend",
+  "version": "1.0.0",
+  "description": "Rayeva - Sustainable Commerce AI Platform Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "echo 'No build step required for Node.js backend'",
+    "production": "NODE_ENV=production node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "@google/generative-ai": "^0.2.1",
+    "mongoose": "^8.0.3"
+  }
+}
+
